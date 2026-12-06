@@ -492,6 +492,13 @@ const places = [
         visited: "1990-10-05",
 		image: "../assets/images/karty/Cesko.png"
 	},
+	{
+		name: "Německo",
+		country: "Německo",
+		state: "revealed",
+        visited: "2026-12-05",
+		image: "../assets/images/karty/Nemecko.png"
+	},
     /*{
 		name: "",
 		country: "",
