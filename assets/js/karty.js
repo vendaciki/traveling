@@ -493,11 +493,18 @@ const places = [
 		image: "../assets/images/karty/Cesko.png"
 	},
 	{
-		name: "Německo",
+		name: "Mnichov",
 		country: "Německo",
 		state: "revealed",
         visited: "2026-12-05",
-		image: "../assets/images/karty/Nemecko.png"
+		image: "../assets/images/karty/Mnichov.png"
+	},
+	{
+		name: "Amsterdam",
+		country: "Nizozemsko",
+		state: "revealed",
+        visited: "2026-12-12",
+		image: "../assets/images/karty/Amsterdam.png"
 	},
     /*{
 		name: "",
