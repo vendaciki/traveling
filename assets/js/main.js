@@ -41,7 +41,7 @@
 
 /* LIGHTBOX */
 function openLightbox(src) {
-	if (window.innerWidth <= 768) {
+	if (false && window.innerWidth <= 768) {
 		// Na mobilu lightbox neotevíráme
 		return;
 	}
