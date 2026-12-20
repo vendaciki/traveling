@@ -284,7 +284,7 @@ const places = [
 	},
     {
 		name: "Wieliczka",
-		country: "Polsko",
+		country: "",
 		state: "revealed",
         visited: "2022-03-26",
 		image: "../assets/images/karty/Wieliczka.png"
